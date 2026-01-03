@@ -1,0 +1,1463 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ html {
+  margin: 0;
+
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden; 
+}
+/* start headre here */
+
+header {
+  position: fixed;
+  background-color: rgb(24, 12, 48);
+  width: 100%;
+  height: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; 
+  padding: 0 1rem; 
+  z-index: 1000;
+}
+.head{
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  width: 100%;
+
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  margin-left: 10rem;
+}
+
+.container {
+  width: 5rem;
+  height: 1.5rem;
+  background-color: #b289f7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  
+}
+
+.container h3 {
+  margin: 0;
+}
+
+h3 {
+  font-size: 1rem;
+  color: #7326f0;
+}
+
+.toggle-mode {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.toggle-checkbox {
+  display: none;
+}
+
+.toggle-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 60px;
+  height: 30px;
+  background: linear-gradient(to right, rgb(178, 137, 247) 50%, rgb(57, 56, 56) 50%);
+  border-radius: 10px;
+  position: relative;
+  cursor: pointer;
+  padding: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.toggle-checkbox:checked + .toggle-label {
+  background: linear-gradient(to right, rgb(178, 137, 247) 50%, rgb(59, 58, 58) 50%);
+}
+
+.toggle-label img {
+  width: 25px;
+  height: 25px;
+  transition: opacity 0.3s ease;
+}
+nav{
+  margin-right: 10rem;
+}
+
+nav ul {
+  display: flex;
+  gap: 1rem;
+  list-style-type: none;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+
+}
+
+nav ul li a.Home {
+  color: #7326f0;
+}
+
+.checkbtn {
+  font-size: 30px;
+  color: #7326f0;
+  display: none;
+  cursor: pointer;
+}
+
+#check {
+  display: none;
+}
+/* *****************************************************************************/
+/* home section start here */
+#home{
+ 
+  background-color:rgb(32, 28, 40);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap; 
+  
+}
+
+.frist{
+ 
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10rem;
+  margin-top: 2rem;
+}
+
+.intro img{
+  width: 40px;
+  height: 40px;
+}
+.intro h2{
+  margin-left: 0.5rem;
+  margin-bottom: 0.4rem;
+  font-size: 25px;
+  color: white;
+}
+.intro h1{
+  margin-left: 0.5rem;
+  margin-bottom: 0.4rem;
+  font-size: 30px;
+  color: white;
+}
+.intro p{
+  margin-left: 0.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 15px;
+  color: white;
+}
+.intro a{
+  margin-left: 0.5rem;
+}
+.photo img{
+  width:200px;
+  height: 250px;
+ border-radius: 10px;
+}
+button{
+  margin-top: 1rem;
+  background-color: rgb(178, 137, 247);
+  color: #7326f0;
+  font-weight: bold;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 40px;
+  cursor: pointer;
+  box-shadow: rgba(248, 246, 246, 0.25) 0px 54px 55px, rgba(249, 245, 245, 0.12) 0px -12px 30px, rgba(224, 219, 219, 0.12) 0px 4px 6px, rgba(234, 233, 233, 0.17) 0px 12px 13px, rgba(233, 230, 230, 0.09) 0px -3px 5px;
+  
+}
+button:hover {
+  transform: scale(1.1); 
+}
+/*************************************************************************************/
+/* home section end here */
+
+/* about section start here */
+#about{
+  background-color: rgb(24, 12, 48);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* flex-wrap: wrap; */
+}
+.second{
+ 
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  color: white;
+ 
+}
+.second img{
+  width: 200px;
+  height: 350px;
+  border-radius: 10px;
+}
+.aboutme{
+  width: 40rem;
+  height: 370px;
+  
+}
+.aboutme h3{
+  color:#fff;
+}
+.aboutme a{
+  text-decoration: none;
+}
+.aboutme h1{
+  font-size: 25px;
+color: #f7f6f8;
+}
+.aboutme h3{
+  margin-top: 0.1rem;
+  margin-bottom: 0.5rem;
+}
+.aboutme h1 .me {
+  color: #b289f7; 
+}
+.aboutme p{
+  font-size: 14px;
+  text-align: justify;
+
+}
+/* about section end here */
+/* ********************************************************************** */
+/* skill section start here */
+#skills{
+  padding-left: 3rem;
+  background-color:#201c28;
+  height: 100vh;
+  color: #f8f6f6;
+}
+.straight-line{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap:5rem;
+}
+#skills h1{
+  font-size: 24px;
+  padding-top: 4rem;
+  padding-bottom: 1rem;
+  color: #e7e0e0;
+  text-align: center;
+}
+.skill-area{
+  box-shadow:  rgb(178, 137, 247) 0px 5px 15px;
+  margin-top: 2rem;
+  display:flex;
+  flex-direction:column;
+ border-radius: 10px;
+  padding:1rem;
+  width:25rem;
+  
+}
+
+.skill{
+  position:relative;
+  margin-bottom: 15px;
+}
+.skill-title{
+  font-size: 18px;
+  margin-bottom: 7px;
+}
+.skill-area h1{
+ margin-top: -4rem;
+}
+.skill-bar{
+  width:100% ;
+  background: rgba(221, 217, 217, 0.6);
+  height:15px;
+  border-radius: 100px;
+  position: absolute;
+}
+.skill-fill{
+  background:#6924e1 ;
+  height: 15px ;
+  border-radius: 100px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right:30px;
+  overflow: hidden;
+}
+.skill-percent{
+  font-size: 15px;
+  color: #570dd6;
+  z-index: 1;
+  }
+  .html{
+    animation:html 2s;
+    width:50% ;
+  }
+  .css{
+    animation:css 2s ;
+    width:80%;
+  }
+  .java{
+    animation:java 2s ;
+    width:60%;
+  }
+  .js{
+    animation:js 2s ;
+    width:55%;
+  }
+  .ds{
+    animation:javascript 2s ;
+    width:50%;
+  }
+  .oops{
+    animation:oops 2s ;
+    width:70%;
+  }
+
+  @keyframes html{
+    from {
+      width:0;
+    }
+    to{
+      width:50%;
+    }
+  }
+  @keyframes css{
+    from {
+      width:0;
+    }
+    to{
+      width:80%;
+    }
+  }
+  @keyframes java{
+    from {
+      width:0;
+    }
+    to{
+      width:60%;
+    }
+  }
+  @keyframes js{
+    from {
+      width:0;
+    }
+    to{
+      width:50%;
+    }
+  }
+  @keyframes ds{
+    from {
+      width:0;
+    }
+    to{
+      width:50%;
+    }
+  }
+  @keyframes oops{
+    from {
+      width:0;
+    }
+    to{
+      width:70%;
+    }
+  }
+  
+  /* circle professinal-skill */
+  
+  .professinal-skill{
+    box-shadow:  rgb(178, 137, 247) 0px 5px 15px;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-top: 1rem;
+    position: relative;
+    width:20rem;
+  }
+  .professinal-skill h1{
+    margin-top: -4rem;
+  }
+  
+  .outer {
+    height: 110px;
+    width: 110px;
+    border-radius: 50%;
+    padding: 20px;
+    box-shadow: 6px 6px 10px -1px rgba(255, 255, 255, 0.7),
+      -6px -6px 10px 1px rgba(255, 255, 255, 0.7);
+    border: 1px solid #570dd6;
+    position: relative; 
+  }
+  
+  .middle-circle  {
+    height: 110px;
+    width: 110px;
+    position: absolute; 
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2; 
+  }
+  
+  .middle-circle circle {
+    fill: none;
+    stroke: rgb(178, 137, 247);
+    stroke-width: 15px; 
+    stroke-dasharray: 440;
+    stroke-dashoffset: 440;
+    animation: anim 2s linear forwards;
+  }
+
+  .team-work .middle-circle circle{
+    stroke-dashoffset: 176;
+  }
+  .creativity .middle-circle circle{
+    stroke-dashoffset: 88;
+  }
+  .problem-solving .middle-circle circle{
+    stroke-dashoffset: 154;
+  }
+  .communication .middle-circle circle{
+    stroke-dashoffset: 66;
+  }
+  
+  .inner {
+    height: 85px;
+    width: 85px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #570dd6;
+    box-shadow: inset 4px 4px 6px -1px rgba(0, 0, 0, 0.2),
+      inset -4px -4px 6px -1px rgba(255, 255, 255, 0.7), -0.5px -0.5px 0px rgba(255, 255, 255, 1),
+      0.5px 0.5px 0px rgba(255, 255, 255, 1), 0.5px 0.5px 0px rgba(0, 0, 0, 0.15),
+      0px 12px -10px rgba(0, 0, 0, 0.5);
+    position: absolute; 
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3; 
+  }
+  
+  .Proskill-one{
+   
+    display: flex;
+   margin-left: 1.5rem;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+  .Proskill-two{
+   
+    display: flex;
+    margin-left: 1.5rem;
+    margin-top: 2rem;
+    gap: 2rem;
+  }
+  #number{
+   
+    font-size: 18px;
+     font-weight:600px;
+     color: #b289f7;
+  }
+  
+  
+  .PS-1{
+    display:flex;
+    font-size: 14px;
+    margin-top: 0.9rem;
+    padding-left: 3rem;
+    gap:4rem;
+   }
+   .PS-2{
+    font-size: 14px;
+    display:flex;
+    margin-top: 0.9rem;
+    padding-left: 1.5rem;
+    gap:3rem;
+   }
+   /* skill section end here */
+/* ***************************************************************** */
+  /*  certificate section  start here */
+
+#Certications{
+  
+  background-color: #180c30;
+  height: 100vh;
+  color: #f8f6f6;
+}
+#Certications h1{
+  font-size: 25px;
+  font-weight: bold;
+  padding-top: 5rem;
+  color: #f4f2f2;
+  text-align: center;
+}
+.certificate{
+  display: flex;
+  margin-top: 4rem;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  
+  gap:1rem;
+ 
+}
+.certificate img{
+  margin-top: 0.5rem;
+  width: 35px; 
+  height:35px;
+}
+.certificate h2{
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+.certificate p{
+  font-size: 14px;
+  margin-bottom: 0.5rem;
+}
+.certificate .btn{
+  margin-top: 1rem;
+  
+}
+.certificate a{
+  color: #570dd6;
+}
+.cer-1, .cer-2, .cer-3{
+  padding: 0.5rem;
+  background-color: #201c28;
+  width: 20rem;
+  height: 20rem;
+  border-radius: 10px;
+  text-align: center;
+ 
+}
+
+.cer-2 img{
+ width: 35px; 
+  height:35px;
+}
+ 
+a{
+  text-decoration: none;
+}
+h6{
+  display: none;
+}
+/* certificate section end here */
+/* ***************************************************** */
+
+/* Project section start here */
+#Project{
+  padding-left: 3rem;
+  background-color:#201c28;
+  height: 100vh;
+  color: #f8f6f6;
+}
+.project-container{
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  flex-wrap: wrap;
+  padding-top: 10rem;
+  padding-left: 3rem;
+}
+.image-container {
+  position: relative;
+  width: 18rem;
+  height: 13rem;
+  padding: 10px;
+  
+  overflow: hidden; /
+}
+.Pro-one{
+  display: flex;
+  flex-wrap: wrap;
+}
+.Pro-two{
+  display: flex;
+  flex-wrap: wrap;
+}
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color:#9c72e480;
+  color: #0d0d0d;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  border-radius: 8px;
+  transition: opacity 0.3s ease, background-color 0.3s ease;
+}
+.image-container:hover img {
+  transform: scale(1.1); 
+}
+
+
+.image-container:hover .overlay {
+  opacity: 1;
+}
+
+.overlay h2 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.overlay p {
+  font-size: 18px;
+  
+  padding: 1rem;
+}
+
+.icon-link {
+  margin-top: 5px;
+}
+
+.icon-link img {
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+}
+
+/* Project section end here */
+/* ****************************************** */
+/* contact section start here */
+#contact {
+  padding-left: 3rem;
+  background-color: #180c30;
+  height: 100vh;
+  color: #f8f6f6;
+}
+
+#contact h1 {
+  padding-top: 3rem;
+  font-size: 30px;
+  text-align: center;
+  margin-bottom: 15px;
+  color: #f9f8f8;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+   border-radius: 8px;
+  max-width: 600px;
+margin: 20px auto;
+}
+
+form.connection {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form.connection .name,
+form.connection .connect {
+  display: flex;
+  gap: 10px;
+}
+
+form.connection .name input,
+form.connection .connect input {
+  flex: 1;
+  padding: 15px; 
+  border-radius: 4px;
+  font-size: 15px; 
+  box-sizing: border-box;
+  height: 50px; 
+  color:#fff;
+  background-color: #201c28;
+}
+
+form.connection textarea {
+
+  
+  width: 100%;
+  padding: 20px;
+  border-radius: 4px;
+  font-size: 20px;
+  resize: none;
+  box-sizing: border-box;
+  height: 150px; 
+  color:#fff;
+  background-color: #201c28;
+}
+
+form.connection button {
+  padding: 10px;
+  width: 150px; 
+  height: 40px;
+  border: none;
+  border-radius: 50px;
+  background-color: #b289f7;
+  color: #7326f0;
+  font-size: 16px;
+  cursor: pointer;
+  align-self: center; 
+}
+
+form.connection button:hover {
+  background-color: #a874f7;
+}
+/* contact section end here */
+/* **************************************************** */
+
+/* footer section start here */
+
+footer {
+  margin: 10rem auto; 
+  background-color: #201c28;
+  width: 70rem;
+  height: 5rem;
+  border-top-left-radius: 20px; 
+  border-top-right-radius: 20px; 
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  gap: 1rem; 
+}
+
+
+
+footer img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover; 
+ 
+}
+
+footer img:hover {
+  transform: scale(1.1); 
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3); 
+}
+
+footer .img-button {
+   background-color: rgba(0, 0, 0, 0.6);
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  
+}
+
+footer .img-button img {
+  width: 40px;
+  height: 40px;
+  
+}
+
+
+/* footer section End  here */
+
+
+
+
+
+
+   
+
+/* *********************************************************************** */
+/* *********************************************************************** */
+/* Responsive Styles */
+@media screen and (max-width: 767px) {
+  
+  .checkbtn {
+    display: block;
+    position: absolute;
+    margin-left:1rem;
+    top: 1rem;
+  }
+  body, html {
+    overflow-x: hidden;
+  }
+
+  .head{
+   
+    padding: 0 1.5rem;
+  }
+  
+
+  nav ul {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    background-color: rgb(24, 12, 48);
+    top: 4rem;
+    left: 0;
+    width: 100%;
+    padding: 1rem 0;
+    margin: 0;
+  }
+
+  #check:checked + label + ul {
+    display: flex;
+  }
+
+  nav ul li {
+    text-align: center;
+    padding: 0.5rem 0;
+  }
+
+  .logo {
+    margin-left: 1rem;
+  }
+
+  .photo img {
+    width: 180px;
+    height: 220px;
+    border-radius: 10px;
+  }
+
+  .intro {
+    margin-left: 1rem;
+  }
+
+  .intro h2 {
+    font-size: 20px;
+  }
+
+  .intro h1 {
+    font-size: 28px;
+  }
+
+  .intro p {
+    font-size: 14px;
+  }
+  .frist{
+ gap: 5rem;
+   
+  }
+  .second img{
+   
+   height: 250px; 
+    display: none;
+   
+  }
+  .toggle-mode{
+    margin-left: 1.5rem;
+  }
+  .aboutme{
+    margin-top: -15rem;
+    margin-right: 1rem;
+    width: 20rem;
+    text-align: center;
+   
+    
+  }
+  .aboutme h1{
+    font-size: 30px;
+  }
+  .aboutme h3{
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .aboutme button{
+    margin-top:0.7rem;
+  }
+  .aboutme p{
+    font-size: 14px;
+  }
+ 
+  #skills h1{
+    padding-top: 1rem;
+   }
+   .straight-line{
+    gap:1rem;
+   
+   }
+  .skill-area{
+    margin-top: -3rem;
+    margin-right: 3rem;
+   width:20rem;
+  }
+  
+  .skill{
+   
+    margin-bottom: 10px;
+  }
+  .skill-title{
+    font-size: 14px;
+    margin-bottom: 5px;
+  }
+  .skill-area h1{
+   display:none;
+  }
+  .skill-bar{
+   height:12px;
+   }
+  .skill-fill{
+   height: 12px ;
+   }
+  .skill-percent{
+    font-size: 15px;
+  }
+  
+   .professinal-skill{
+    width:20rem;
+    margin-right:3rem ;
+   
+   
+   }
+   .professinal-skill h1{
+    display:none;
+   
+   }
+   .outer {
+    height: 80px;
+    width: 80px;
+  }
+ .inner {
+    height: 60px;
+    width: 60px;
+  }
+  .middle-circle {
+    width: 80px; 
+    height: 80px;
+  }
+
+  #number {
+    font-size: 14px;
+  }
+  .professinal-skill{
+   margin-top: 0.5rem;
+   
+   
+  }
+.Proskill-one{
+   
+   
+    gap: 1.5rem;
+    margin-top: 0.5rem;
+   margin-left: 2rem;
+  }
+  .Proskill-two{
+   
+    margin-left: 2rem;
+    margin-top: 0.5rem;
+    gap: 1.5rem;
+  }
+  
+  
+  
+  .PS-1{
+    font-size: 12px;
+    margin-top: 0.2rem;
+    padding-left: 2.5rem;
+    gap:3rem;
+   }
+   .PS-2{
+    font-size: 12px;
+    margin-top: 0.2rem;
+    padding-left: 1.5rem;
+    gap:2.5rem;
+   }
+   
+   #Certications h1{
+    font-size: 25px;
+   padding-top: 2rem;
+   
+  }
+  .certificate{
+    display: flex;
+    margin-top: 2rem;
+    gap:1rem;
+   
+  }
+  .certificate img{
+    margin-top: 0.5rem;
+  }
+  .certificate h2{
+    margin-top: 0.2rem;
+    
+  }
+  .certificate p{
+     display: none;
+  }
+   h6{
+    font-size: 13px;
+  display: block;
+  padding:0.5rem;
+ }
+ 
+  
+  
+ 
+  .cer-1, .cer-2, .cer-3{
+    
+    width: 20rem;
+    height: 11rem;
+   
+  }
+  .cer-3 img{
+   display:none;
+  }
+  .cer-2 img{
+    display:none;
+  }
+  .cer-1 img{
+    display:none;
+  }
+  .certificate .Btn,
+.certificate .btn {
+  margin: 0.5rem auto; 
+  height: 1rem; 
+  width: 9rem; 
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  background-color: #b289f7;
+  border: none; 
+  border-radius: 10px; 
+}
+
+.certificate .Btn a,
+.certificate .btn a {
+  color: #570dd6;
+  text-decoration: none; 
+  font-size: 14px; 
+  font-weight: bold; 
+}
+.image-container {
+  
+  width: 15rem;
+  height: 7rem;
+  padding: 1px;
+  
+  margin-right: 5rem;
+  overflow: hidden; /
+}
+.project-container{
+  
+  padding-top: 2.5rem;
+
+  
+}
+.overlay p {
+ display: none;
+}
+
+
+
+#contact h1 {
+  padding-top: 6.5rem;
+  font-size: 30px;
+ margin-bottom: 20px;
+  
+}
+
+.contact-container {
+  
+  border-radius: 8px;
+  max-width: 300px;
+  margin: 20px auto;
+  padding-right: 2rem;
+}
+
+form.connection {
+gap: 1rem;
+}
+
+form.connection .name,
+form.connection .connect {
+  display: flex;
+  gap: 10px;
+}
+
+form.connection .name input,
+form.connection .connect input {
+ padding: 10px; 
+ font-size: 14px; 
+  height: 40px; 
+  width: 7rem;
+  
+}
+
+form.connection textarea {
+
+ padding: 15px;
+font-size: 20px;
+  resize: none;
+  height: 150px;
+}
+
+
+footer {
+  margin:8.5rem auto;
+  width: 18rem;
+  
+}
+}
+
+
+/* ................................................................ */
+@media screen and (min-width: 768px) and (max-width:930px){
+  .checkbtn {
+    display: block;
+    position: absolute;
+    margin-left: 1rem;
+    top: 1rem;
+  }
+  body, html {
+    overflow-x: hidden;
+  }
+
+  
+
+  nav ul {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    background-color: rgb(24, 12, 48);
+    top: 4rem;
+    left: 0;
+    width: 100%;
+    padding: 1rem 0;
+    margin: 0;
+  }
+
+  #check:checked + label + ul {
+    display: flex;
+  }
+
+  nav ul li {
+    text-align: center;
+    padding: 0.5rem 0;
+  }
+
+  .logo {
+    margin-left: 1rem;
+  }
+  
+
+  .photo img {
+    width: 300px;
+    height: 350px;
+    border-radius: 10px;
+  }
+
+  .intro {
+    margin-left: 2rem;
+  }
+
+  .intro h2 {
+    font-size: 30px;
+  }
+
+  .intro h1 {
+    font-size: 35px;
+  }
+
+  .intro p {
+    font-size: 25px;
+  }
+  .frist{
+ gap: 5rem;
+   
+  }
+  .second img{
+    margin-top: -8rem;
+   width: 250px;
+   height: 300px; 
+   
+   
+  }
+  .toggle-mode{
+    margin-left: 1.5rem;
+  }
+  .aboutme{
+   
+    margin-right: 1rem;
+    width: 35rem;
+    text-align: center;
+   
+    
+  }
+  .aboutme h1{
+    font-size: 35px;
+  }
+  .aboutme h3{
+    font-size: 20px;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .aboutme button{
+    margin-top:0.7rem;
+  }
+  .aboutme p{
+    font-size: 16px;
+  }
+ 
+  #skills h1{
+    padding-top: 1rem;
+   }
+   .straight-line{
+    gap:1rem;
+   
+   }
+  .skill-area{
+    margin-top: -2rem;
+    margin-right: 3rem;
+   width:30rem;
+  }
+  
+  .skill{
+   margin-top: -1rem;
+    margin-bottom: 15px;
+  }
+  .skill-title{
+    font-size: 25px;
+    margin-bottom: 5px;
+  }
+  
+  .skill-bar{
+   height:20px;
+   }
+  .skill-fill{
+   height: 20px ;
+   }
+  .skill-percent{
+    font-size: 18px;
+  }
+   
+   .professinal-skill{
+    width:30rem;
+    margin-right:3rem ;
+   
+   
+   }
+   .professinal-skill h1{
+    
+    margin-top: -1rem;
+   }
+   .outer {
+    height: 120px;
+    width: 120px;
+  }
+ .inner {
+    height: 90px;
+    width: 90px;
+  }
+  .middle-circle {
+    width: 120px; 
+    height: 120px;
+  }
+
+  #number {
+    font-size: 17px;
+  }
+  .professinal-skill{
+   margin-top: 0.5rem;
+   
+   
+  }
+.Proskill-one{
+   
+   
+    gap: 1.5rem;
+    margin-top: -2rem;
+   margin-left: 5rem;
+  }
+  .Proskill-two{
+   
+    margin-left: 5rem;
+    margin-top: 0.5rem;
+    gap: 1.5rem;
+  }
+  
+  
+  
+  .PS-1{
+    font-size: 16px;
+    margin-top: 0.2rem;
+    padding-left: 7.5rem;
+    gap:4rem;
+   }
+   .PS-2{
+    font-size: 16px;
+    margin-top: 0.2rem;
+    padding-left: 5rem;
+    gap:2rem;
+   }
+   
+   #Certications h1{
+    font-size: 40px;
+   padding-top: 3rem;
+   
+  }
+  .certificate{
+    
+    margin-top: 5rem;
+    gap:1rem;
+   
+  }
+  .certificate img{
+    margin-top: 0.5rem;
+  }
+  .certificate h2{
+    margin-top: 0.2rem;
+    
+  }
+  .certificate p{
+     display: none;
+  }
+   h6{
+    font-size: 13px;
+  display: block;
+  padding:0.5rem;
+ }
+ 
+  
+  
+ 
+  .cer-1, .cer-2, .cer-3{
+    
+    width: 30rem;
+    height: 15rem;
+   
+  }
+  .cer-3 img{
+   display:none;
+  }
+  .cer-2 img{
+    display:none;
+  }
+  .cer-1 img{
+    display:none;
+  }
+  .certificate .Btn,
+.certificate .btn {
+  margin: 0.5rem auto; 
+  height: 1rem; 
+  width: 9rem; 
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  background-color: #b289f7;
+  border: none; 
+  border-radius: 10px; 
+}
+
+.certificate .Btn a,
+.certificate .btn a {
+  color: #570dd6;
+  text-decoration: none; 
+  font-size: 14px; 
+  font-weight: bold; 
+}
+.image-container {
+  
+  width: 20rem;
+  height: 9rem;
+  padding: 5px;
+  
+  margin-right: 5rem;
+  overflow: hidden; /
+}
+.project-container{
+  
+  padding-top:4rem;
+  padding-left: 11rem;
+  
+}
+.overlay p {
+ display: none;
+}
+
+
+
+#contact h1 {
+  padding-top: 6rem;
+  font-size: 40px;
+ margin-bottom: 20px;
+  
+}
+
+.contact-container {
+  
+  border-radius: 8px;
+  max-width: 600px;
+  margin: 20px auto;
+  padding-right: 2rem;
+}
+
+form.connection {
+gap: 1rem;
+}
+
+form.connection .name,
+form.connection .connect {
+  display: flex;
+  gap: 10px;
+}
+
+form.connection .name input,
+form.connection .connect input {
+ padding: 10px; 
+ font-size: 14px; 
+  height: 50px; 
+  width: 7rem;
+  
+}
+
+form.connection textarea {
+
+ padding: 15px;
+font-size: 20px;
+  resize: none;
+  height: 150px;
+}
+
+
+footer {
+  margin:15rem auto;
+  width: 40rem;
+  
+}
+
+
+
+
+}
+
